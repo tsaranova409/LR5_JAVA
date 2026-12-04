@@ -2,6 +2,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     java
+    application
     alias(libs.plugins.kotlin.jvm)
 }
 
@@ -38,4 +39,8 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
+}
+
+application {
+    mainClass.set("ua.kpi.comsys.java.HybridApp")
 }
