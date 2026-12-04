@@ -1,0 +1,1 @@
+rootProject.name = "LR5_JAVA"
