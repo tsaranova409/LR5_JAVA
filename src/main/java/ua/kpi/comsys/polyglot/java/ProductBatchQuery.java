@@ -17,7 +17,6 @@ public record ProductBatchQuery(
                 categoryFilter, "Category filter required"
         );
 
-        // створення незмінної копії списку
         productIds = List.copyOf(productIds);
     }
 }
